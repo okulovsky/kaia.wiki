@@ -28,6 +28,10 @@ https://github.com/OpenAccess-AI-Collective/axolotl supposedly has an already de
 
 https://github.com/stanfordnlp/dspy - lockpicking? Chooses the prompt to "train" on dataset
 
+unsloth seems to be SotA solution to fine-tune LLMs.
+
+https://github.com/languagetool-org/languagetool this solution, although not LLM, detects grammar errors in multiple languages. It could be used in the language skills to correct grammar.
+
 # Voice recognition
 
 To use https://github.com/SYSTRAN/faster-whisper insread of Whisper. Only integration with BrainBox is needed
@@ -38,27 +42,18 @@ Kaldi: it needs to be extracted from the Rhasspy and accept several models, kind
 
 https://github.com/rhasspy/rhasspy-asr-kaldi seems like this repo actually does it, and converts rhasspy-nlu graph into Kladi model. We need to understand how and from where to download base profiles, also, raise an error if unknown words are encountered.
 
-This thing parses voice to phonemes not letters. May be used in language skills to improve pronunciation
 
-https://github.com/huytd/speech
+This thing parses voice to phonemes not letters. May be used in language skills to improve pronunciation by comparing with ESpeakPhonemizer https://github.com/huytd/speech , https://alphacephei.com/vosk/ 
+
 
 # Voice/Sound generation
 
-https://mynoise.net/NoiseMachines/dungeonRPGSoundscapeGenerator.php can help to generate back noises such as ocean etc for athmosphere, This https://stability.ai/news/introducing-stable-audio-open can do it too but seems just a more expensive tool for the same purpose
+https://mynoise.net/NoiseMachines/dungeonRPGSoundscapeGenerator.php can help to generate back noises such as ocean etc for athmosphere, This 
 
-StyleTTS may replace TortoiseTTS.
+https://stability.ai/news/introducing-stable-audio-open can do it too but seems just a more expensive tool for the same purpose
 
-https://github.com/yl4579/StyleTTS2
+StyleTTS may replace TortoiseTTS. https://github.com/yl4579/StyleTTS2 https://huggingface.co/spaces/styletts2/styletts2 The voice quality is very good, it's less resource-intense and more stable than TortoiseTTS. It also supports emotions, so voice's samples can be generated from different emotions and then VITS would train on them as if on different voices. To proceed, integration of StyleTTS into BrainBox is needed
 
-https://huggingface.co/spaces/styletts2/styletts2
-
-The voice quality is very good, it's less resource-intense and more stable than TortoiseTTS.
-
-It also supports emotions, so voice's samples can be generated from different emotions and then VITS would train on them as if on different voices.
-
-To proceed, integration of StyleTTS into BrainBox is needed
-
-To clean up voices from imperfect sources, this might be used https://huggingface.co/spaces/ResembleAI/resemble-enhance
 
 To train VITS model of a character in another language:
 
@@ -67,7 +62,6 @@ To train VITS model of a character in another language:
     As for voice transfer: the problem is to generate some voice samples on language X, having only english samples. Since the amount is really small, anything would work, including paid solutions.
 
     Elevenlabs do not really capture voice peculiarities.
-    OpenVoice captures tone https://github.com/myshell-ai/OpenVoice , but not other things such as tempo etc. Maybe a solution could be to reproduce the voices manually (i.e. with own mouth) and then use OpenVoice to improve tone. Integration of OpenVoice to BrainBox is needed.
 
 
 
