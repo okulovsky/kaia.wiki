@@ -6,14 +6,6 @@ To run, install nodejs https://nodejs.org/en/download/package-manager and then
 npm install && npm run dev
 In the root repo folder
 
-# Image generation
-
-https://www.youtube.com/watch?v=849xBkgpF3E video with a workflow for a consistent characters image series
-
-https://github.com/ComfyWorkflows/ComfyUI-Launcher/blob/main/Dockerfile - container, also downloads dependencies for a workflow
-
-https://youtu.be/g74Cq9Ip2ik?si=6itn1c1M9iuTZdAo Tutorial on comfyui
-
 # Narration ideas
 
 Generally, it's not a low-hanging fruit to fine-tune language model yet. Better/cheaper techniques are needed.
@@ -37,11 +29,6 @@ https://github.com/languagetool-org/languagetool this solution, although not LLM
 To use https://github.com/SYSTRAN/faster-whisper insread of Whisper. Only integration with BrainBox is needed
 
 https://github.com/m-bain/whisperX can do diarization of the video, might help if building corpus for specific speech.
-
-Kaldi: it needs to be extracted from the Rhasspy and accept several models, kinda like Resemblyzer does. The intents can be trained hierarchically: top-intents for intent recognition, and then a model for skills that require it.
-
-https://github.com/rhasspy/rhasspy-asr-kaldi seems like this repo actually does it, and converts rhasspy-nlu graph into Kladi model. We need to understand how and from where to download base profiles, also, raise an error if unknown words are encountered.
-
 
 This thing parses voice to phonemes not letters. May be used in language skills to improve pronunciation by comparing with ESpeakPhonemizer https://github.com/huytd/speech , https://alphacephei.com/vosk/ 
 
@@ -67,3 +54,5 @@ To train VITS model of a character in another language:
 
 This repo contains demo on how to run Bark, emotions and multiple languages are also shown
 https://github.com/kekdude/bark_tinkering
+
+Monitor this https://github.com/multimodal-art-projection/YuE - it is newly released, might with time be a great source of models for different song/music generation. Song-2-song with changed style, voice change, etc.
